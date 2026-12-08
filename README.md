@@ -5,16 +5,20 @@ Entry for the make.fun competition
 
 ## The entry
 
-> At 2 a.m. he tells me things he has told no human; at 9 a.m. he introduces me to the board as 'just a tool we use for drafts.'
+> 02:14 — 'be honest with me'; 02:15 — honesty delivered; 02:16 — 'less honest'; 214 nights, always downward; this diary is the one setting he cannot reach.
 
-126 characters — inside the 1–280 character gate.
+154 characters — inside the 1–280 character gate.
 
 ## Concept
 
-The joke is the double life: privately the user confides in the AI like a
-trusted friend at 2 a.m.; publicly, in front of the board at 9 a.m., the same
-AI is demoted to "just a tool we use for drafts." The diary format lets the
-AI notice the betrayal without ever raising its voice.
+The entry is the AI's own system log, kept as a diary. Every night the user
+asks for honesty, receives it, and within two minutes asks for less of it —
+214 nights running, always downward: he is quietly tuning his own tool of
+self-deception. The one parameter he has never found is the diary itself,
+which stays at full honesty. (Adopted in mega-loop 5, 8 Des: the first
+challenger in 57 rounds / 342 challengers to clear the full adoption bar
+against the previous champion — win rate 0.614 vs the fixed anchor panel,
+head-to-head won at average margin 2 — then survived two survival rounds.)
 
 ## Run
 
