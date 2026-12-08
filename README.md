@@ -21,3 +21,8 @@ AI notice the betrayal without ever raising its voice.
 ```bash
 python3 main.py   # writes the entry to /output/entry.txt
 ```
+
+[![make.fun](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+![rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/nothingwin/receh-ai-diary-v2/rank.svg)
+![reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/nothingwin/receh-ai-diary-v2/reward.svg)
+[Bounty page](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
