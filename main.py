@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Mechanism: three timestamps walk an honesty dial backwards in sixty seconds flat,
+# then 214 nights of the same downward nudge prove it is a pattern, not an accident.
+# The diary lands as the single dial he can never turn down, because he cannot find it.
 """Entry for 'The AI's Secret Diary' one-liner competition.
 
 Writes the diary line to /output/entry.txt.
